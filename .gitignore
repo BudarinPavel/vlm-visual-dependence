@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+_gitignore
+
+# Outputs
+outputs/figures/*
+outputs/logs/*
+outputs/runs/*
+outputs/tables/*
+!outputs/figures/.gitkeep
+!outputs/logs/.gitkeep
+!outputs/runs/.gitkeep
+!outputs/tables/.gitkeep
+
+# Data
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Keep sample folder structure if needed
+!data/
+!data/samples/
+!data/samples/.gitkeep
+
+# Hugging Face / model caches
+.cache/
+.huggingface/
+hf_cache/
+transformers_cache/
+
+# Logs
+*.log
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Local secrets
+.env
+.env.*
+*.token

@@ -1,0 +1,11 @@
+torch
+torchvision
+torchaudio
+transformers
+accelerate
+safetensors
+pillow
+matplotlib
+pandas
+jupyter
+ipykernel

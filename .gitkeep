@@ -1,0 +1,7 @@
+touch data/samples/.gitkeep
+touch outputs/figures/.gitkeep
+touch outputs/logs/.gitkeep
+touch outputs/runs/.gitkeep
+touch outputs/tables/.gitkeep
+touch data/raw/.gitkeep
+touch data/processed/.gitkeep
